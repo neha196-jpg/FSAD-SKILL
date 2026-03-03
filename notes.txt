@@ -1,0 +1,2 @@
+This project demonstrates Git version control workflow.
+Includes branching and merging.
